@@ -1,0 +1,6 @@
+{
+  "name": "from-me-to-you",
+  "description": "Scrapbook surat digital personal dengan lima profil terproteksi PIN, autosave draft, dan dashboard pemilik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
